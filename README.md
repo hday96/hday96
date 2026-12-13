@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**hday96/hday96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Harrison (Harry) Day
 
-Here are some ideas to get you started:
+RevOps and GTM systems builder based in Ottawa, Canada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build revenue systems from the ground up, including CRM structure, prospecting workflows, reporting, and automation. My recent work includes building a RevOps engine in HubSpot and a Python prospecting tool using the Google Places API to prioritize hospitality accounts.
+
+Currently building with SQL, Python, and the Claude API.
+
+## Tools
+
+HubSpot, Salesforce, Clay, Apollo, ZoomInfo, Outreach, Gong, Zendesk, Zapier, Airtable, Python, Google Places API, Claude, ChatGPT
+
+## Current projects
+
+- Python and SQL data pipeline for GTM workflows
+- Sanitized recreation of a hospitality account prospecting tool
+- Claude API agent for GTM operations
